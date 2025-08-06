@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontline Lawn Rescue</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Frontline Lawn Rescue</h1>
+      <p>Firefighter Owned. Lawn Care You Can Trust.</p>
+      <a href="#contact" class="btn">Get a Free Quote</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At Frontline Lawn Rescue, we bring the same dedication and integrity from the firehouse to your front yard. As a firefighter-owned and operated business, you can trust us to care for your lawn like it's our own.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Lawn Mowing & Trimming</li>
+      <li>Edging & Cleanups</li>
+      <li>Seasonal Maintenance</li>
+      <li>Mulching & Flower Beds</li>
+      <li>Custom Lawn Care Plans</li>
+    </ul>
+  </section>
+
+  <section id="why">
+    <h2>Why Choose Us?</h2>
+    <p>We're more than just lawn care. We're built on service, precision, and trust — values instilled by years on the frontline. Your satisfaction is our mission.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Frontline Lawn Rescue. All rights reserved.</p>
+  </footer>
+</body>
+</html>
